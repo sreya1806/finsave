@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="mb-4">Add Transaction</h2>
+
+<form method="post" class="p-3 border rounded shadow-sm">
+    <div class="mb-3">
+        <label>Amount (₹):</label>
+        <input type="number" step="0.01" name="amount" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+        <label>Category:</label>
+        <input type="text" name="category" class="form-control" placeholder="e.g. Food, Rent" required>
+    </div>
+
+    <div class="mb-3">
+        <label>Type:</label>
+        <select name="type" class="form-control" required>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label>Date:</label>
+        <input type="date" name="date" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+        <label>Note (optional):</label>
+        <input type="text" name="note" class="form-control">
+    </div>
+
+    <div class="mb-3">
+        <label>Tag (optional):</label>
+        <input type="text" name="tag" class="form-control">
+    </div>
+
+    <button type="submit" class="btn btn-success">💾 Save Transaction</button>
+</form>
+
+{% endblock %}

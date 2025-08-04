@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Expense Report by Category</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Total Amount (INR)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in report %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>₹{{ row[1] }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

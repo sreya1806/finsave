@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Set Monthly Budget</h2>
+<form method="post">
+    <input type="number" name="amount" class="form-control mb-2" placeholder="Budget Amount" value="{{ budget }}" required>
+    <button type="submit" class="btn btn-primary">Set Budget</button>
+</form>
+{% endblock %}

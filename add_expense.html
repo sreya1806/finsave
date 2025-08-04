@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <h3 class="text-center mb-4">Add New Expense</h3>
+    <form method="post">
+      <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input type="text" name="title" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Amount (₹)</label>
+        <input type="number" name="amount" step="0.01" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Category</label>
+        <input type="text" name="category" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Tag / Description</label>
+        <input type="text" name="tag" class="form-control" placeholder="Optional note (e.g., 'groceries', 'Uber')">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Date</label>
+        <input type="date" name="date" class="form-control" required>
+      </div>
+      <button class="btn btn-success w-100">Add Expense</button>
+    </form>
+  </div>
+</div>
+{% endblock %}
